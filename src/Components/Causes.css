@@ -1,0 +1,135 @@
+.svf-causes-section {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.svf-causes-wrapper {
+  max-width: 1250px;
+  margin: auto;
+  text-align: center;
+}
+
+.svf-causes-badge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: #eef9f0;
+  color: #2e7d32;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.svf-causes-heading {
+  font-size: 42px;
+  color: #222;
+  margin-bottom: 18px;
+}
+
+.svf-causes-heading span {
+  color: #2e7d32;
+}
+
+.svf-causes-subtitle {
+  max-width: 720px;
+  margin: auto;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 60px;
+}
+
+.svf-causes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+  gap: 30px;
+}
+
+.svf-causes-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 35px;
+  text-align: left;
+  transition: .4s;
+  border: 1px solid #ececec;
+  position: relative;
+  overflow: hidden;
+}
+
+.svf-causes-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 5px;
+  height: 0%;
+  background: #2e7d32;
+  transition: .4s;
+}
+
+.svf-causes-card:hover::before {
+  height: 100%;
+}
+
+.svf-causes-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(0,0,0,.08);
+}
+
+.svf-causes-icon {
+  width: 75px;
+  height: 75px;
+  background: #eef9f0;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  margin-bottom: 25px;
+  transition: .4s;
+}
+
+.svf-causes-card:hover .svf-causes-icon {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.svf-causes-title {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #222;
+}
+
+.svf-causes-text {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.svf-causes-button {
+  background: transparent;
+  border: none;
+  color: #2e7d32;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.svf-causes-button:hover {
+  letter-spacing: 1px;
+}
+
+@media(max-width:768px){
+
+.svf-causes-heading{
+    font-size:32px;
+}
+
+.svf-causes-grid{
+    grid-template-columns:1fr;
+}
+
+.svf-causes-card{
+    padding:28px;
+}
+
+}
